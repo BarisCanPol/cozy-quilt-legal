@@ -16,7 +16,7 @@
         <a href="terms.html">Terms</a>
       </nav>
       <p class="lang-switch"><a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
-      <p class="meta">Effective / yürürlük: 9 November 2026 · package <code>com.cozyquilt.app</code></p>
+      <p class="meta">Effective / yürürlük: 23 November 2026 · package <code>com.cozyquilt.app</code></p>
     </header>
     <main>
       <section id="tr">
@@ -45,9 +45,9 @@
         <h2>3. Cihazda tutulan bilgiler</h2>
         <p>Oyun, cihazın yerel deposunda şunları tutabilir:</p>
         <ul>
-          <li>Bölüm / seviye ilerlemesi (tamamlanan seviyeler, en iyi hamle, başarımlar)</li>
+          <li>Bölüm / seviye ilerlemesi (tamamlanan seviyeler, en iyi hamle, başarımlar, özel işler)</li>
           <li>Günlük bulmaca geçmişi (tekrarı önlemek için imza ve tarihler)</li>
-          <li>Tercihler (titreşim, tema, dil, kullanım verisi paylaşımı)</li>
+          <li>Tercihler (titreşim, tema, dil, kullanım verisi paylaşımı, hatırlatma, hangi güncelleme notunu gördüğünüz)</li>
           <li>Tek aktif bölüm için ortada bırakılan oyun anlık görüntüsü</li>
         </ul>
         <p>
@@ -76,7 +76,7 @@
           <strong>Google Firebase Analytics</strong> (Google LLC) kullanılır. Gönderilenler:
         </p>
         <ul>
-          <li>Oyun içi olaylar: bölüm başlatma, bitirme ve yeniden başlatma; hamle sayısı, süre, ipucu kullanımı; açılan ekranlar; öğreticinin tamamlanması</li>
+          <li>Oyun içi olaylar: bölüm başlatma, bitirme ve yeniden başlatma; hamle sayısı, süre, ipucu kullanımı; açılan ekranlar; öğreticinin tamamlanması; tema değişimi, haritaya dokunma, yenilikler kartındaki seçim</li>
           <li>Oturum bilgisi (uygulamanın açılması, süre), uygulama sürümü, cihaz modeli, işletim sistemi sürümü, dil</li>
           <li>IP adresinden türetilen yaklaşık konum (ülke / şehir düzeyi; IP adresinin kendisi saklanmaz)</li>
           <li>Firebase’in uygulama kurulumuna atadığı rastgele bir kimlik (app instance ID)</li>
@@ -97,6 +97,8 @@
           İsteğe bağlı <strong>günlük bulmaca hatırlatması</strong>, cihazınızda kurulan yerel
           bildirimlerle çalışır; bunun için bize ya da herhangi bir sunucuya hiçbir şey gönderilmez.
           Siz açana kadar kapalıdır ve Ayarlar → Hatırlatma’dan kapatılabilir ya da saati değiştirilebilir.
+          Hatırlatma açıksa uygulama, oyundaki bir değişiklik (örneğin bir güncellemeyle gelen yenilikler) için ara sıra yerel bir
+          duyuru da gösterebilir; bunlar da cihazınızda kurulur ve hatırlatmayı kapatınca durur.
         </p>
         <p>
           Oyun içi özellikleri (ör. oyundaki bir seçim senaryosu) uzaktan açıp kapatmak için
@@ -152,9 +154,9 @@
         <h2>3. Information kept on the device</h2>
         <p>The game may store locally:</p>
         <ul>
-          <li>Chapter / level progress (completed levels, best moves, achievements)</li>
+          <li>Chapter / level progress (completed levels, best moves, achievements, special puzzles)</li>
           <li>Daily-puzzle play history (signatures and dates needed to avoid repeats)</li>
-          <li>Preferences (haptics, theme, language, usage-data sharing)</li>
+          <li>Preferences (haptics, theme, language, usage-data sharing, reminder, which update notes you have seen)</li>
           <li>An optional mid-level resume snapshot for the one active in-progress level</li>
         </ul>
         <p>
@@ -183,7 +185,7 @@
           <strong>Google Firebase Analytics</strong> (Google LLC). It sends:
         </p>
         <ul>
-          <li>In-game events: level start, completion and restart; move count, time, hint use; screens opened; tutorial completion</li>
+          <li>In-game events: level start, completion and restart; move count, time, hint use; screens opened; tutorial completion; theme changes, map taps, what&rsquo;s-new card actions</li>
           <li>Session information (app opens, duration), app version, device model, OS version, language</li>
           <li>Approximate location derived from the IP address (country / city level; the IP address itself is not stored)</li>
           <li>A random identifier Firebase assigns to the app installation (app instance ID)</li>
@@ -202,7 +204,9 @@
         <p>
           The optional <strong>daily puzzle reminder</strong> uses local notifications scheduled on
           your device; nothing is sent to us or to any server for it. It stays off until you turn it
-          on, and you can turn it off or change its time in Settings → Reminder.
+          on, and you can turn it off or change its time in Settings → Reminder. If the reminder is on,
+          the app may also show an occasional local notice about a change in the game (for example
+          what is new after an update); these are scheduled on your device too and stop when you turn the reminder off.
         </p>
         <p>
           To switch in-game features on or off remotely (for example, a choice scenario in the
