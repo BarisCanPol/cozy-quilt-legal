@@ -1,4 +1,4 @@
-# Cozy Quilt — Privacy & Terms
+# Setstone (formerly Cozy Quilt) — Privacy & Terms
 
 Public pages for Google Play. Do not paste `github.com/.../blob` links into Play Console.
 
