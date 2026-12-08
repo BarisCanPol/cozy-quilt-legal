@@ -16,14 +16,14 @@
         <a href="terms.html">Terms</a>
       </nav>
       <p class="lang-switch"><a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
-      <p class="meta">Effective / yürürlük: 1 December 2026 · package <code>com.cozyquilt.app</code></p>
+      <p class="meta">Effective / yürürlük: 8 December 2026 · package <code>com.cozyquilt.app</code></p>
     </header>
     <main>
       <section id="tr">
         <h2>1. Kim bu politikayı yayımlıyor</h2>
         <p>
-          Bu politika, Google Play’de <strong>Setstone</strong> (eski adıyla Cozy Quilt) olarak listelenen
-          oyunun yayıncısına aittir. İletişim: <a href="mailto:bcgamesstudios@gmail.com">bcgamesstudios@gmail.com</a>
+          Bu politika, Android ve iOS için <strong>Setstone</strong> (eski adıyla Cozy Quilt)
+          oyununun yayıncısına aittir. İletişim: <a href="mailto:bcgamesstudios@gmail.com">bcgamesstudios@gmail.com</a>
         </p>
 
         <h2>2. Bu sürüm ne yapar (ve ne yapmaz)</h2>
@@ -36,7 +36,7 @@
         <ul>
           <li>Hesap, kayıt veya giriş yoktur.</li>
           <li>Kullanım analitiği için Google Firebase Analytics kullanılır; çökme raporu SDK’sı yoktur.</li>
-          <li>Reklam kimliği (Advertising ID) toplanmaz.</li>
+          <li>Reklam kimliği toplanmaz: Android’de Advertising ID, iOS’ta IDFA. iOS’ta satıcı kimliği (IDFV) de gönderilmez. Uygulamalar ve web siteleri arasında izleme (tracking) yapılmaz.</li>
           <li>Reklam SDK’sı yoktur; uygulama içi satın alınabilir ürün şu an sunulmaz.</li>
           <li>Konum, rehber, fotoğraf veya mikrofon erişimi yoktur.</li>
         </ul>
@@ -82,7 +82,7 @@
           <li>Firebase’in uygulama kurulumuna atadığı rastgele bir kimlik (app instance ID)</li>
         </ul>
         <p>
-          Ad, e-posta, hesap, reklam kimliği (Advertising ID) veya Android cihaz kimliği
+          Ad, e-posta, hesap, reklam kimliği (Android’de Advertising ID, iOS’ta IDFA) veya Android cihaz kimliği
           (SSAID) gönderilmez. Veriler reklam kişiselleştirmesinde kullanılmaz ve
           satılmaz. Veriler Google sunucularında, Türkiye dışında (ör. ABD) işlenir;
           kullanıcı düzeyindeki veriler Google Analytics saklama süresi (2 ay)
@@ -109,14 +109,14 @@
           uygulama ona bağlanmaz ve içindeki varsayılan anahtarları kullanır.
         </p>
         <p>
-          Bu sürümde reklam veya ödeme üçüncü tarafı yoktur. Google Play uygulamanın
-          dağıtımını ve (testçiler için) yüklemeyi kendi gizlilik politikasına göre yönetir.
+          Bu sürümde reklam veya ödeme üçüncü tarafı yoktur. Google Play ve Apple App Store uygulamanın
+          dağıtımını ve (testçiler için) yüklemeyi kendi gizlilik politikalarına göre yönetir.
         </p>
 
         <h2>7. Değişiklikler</h2>
         <p>
-          Reklam, analitik veya satın alma eklenirse bu sayfa ve Play Console Data
-          safety formu aynı dönemde güncellenir. Tarih yukarıda yazılır.
+          Reklam, analitik veya satın alma eklenirse bu sayfa, Play Console Data
+          safety formu ve App Store gizlilik beyanı aynı dönemde güncellenir. Tarih yukarıda yazılır.
         </p>
 
         <h2>8. İletişim</h2>
@@ -130,8 +130,8 @@
       <section id="en">
         <h2>1. Who publishes this policy</h2>
         <p>
-          This policy is issued by the publisher of <strong>Setstone</strong> (formerly Cozy Quilt) as
-          listed on Google Play. Contact: <a href="mailto:bcgamesstudios@gmail.com">bcgamesstudios@gmail.com</a>
+          This policy is issued by the publisher of <strong>Setstone</strong> (formerly Cozy Quilt) for
+          Android and iOS. Contact: <a href="mailto:bcgamesstudios@gmail.com">bcgamesstudios@gmail.com</a>
         </p>
 
         <h2>2. What this version does (and does not do)</h2>
@@ -144,7 +144,7 @@
         <ul>
           <li>There is no account, sign-up, or sign-in.</li>
           <li>Google Firebase Analytics is used for usage analytics; there is no crash-reporting SDK.</li>
-          <li>The advertising ID is not collected.</li>
+          <li>No advertising ID is collected: neither the Android Advertising ID nor the iOS IDFA. The iOS identifier for vendor (IDFV) is not sent either. The app does not track you across other companies’ apps or websites.</li>
           <li>There is no ads SDK; in-app products are not offered in this build.</li>
           <li>The game does not access location, contacts, photos, or the microphone.</li>
         </ul>
@@ -190,7 +190,7 @@
           <li>A random identifier Firebase assigns to the app installation (app instance ID)</li>
         </ul>
         <p>
-          No name, email, account, advertising ID, or Android device ID (SSAID) is sent.
+          No name, email, account, advertising ID (Android Advertising ID or iOS IDFA), or Android device ID (SSAID) is sent.
           The data is not used for ad personalization and is not sold. It is processed
           on Google servers outside Türkiye (e.g. the United States); user-level data is
           deleted after the Google Analytics retention period (2 months).
@@ -216,14 +216,14 @@
           does not contact it and uses the switches built into the app.
         </p>
         <p>
-          This version includes no advertising or payment third party. Google Play
-          handles distribution and tester installs under Google’s own privacy policy.
+          This version includes no advertising or payment third party. Google Play and the
+          Apple App Store handle distribution and tester installs under their own privacy policies.
         </p>
 
         <h2>7. Changes</h2>
         <p>
-          If ads, analytics, or purchases are added, this page and the Play Console
-          Data safety form will be updated in the same period. The date above will
+          If ads, analytics, or purchases are added, this page, the Play Console
+          Data safety form and the App Store privacy details will be updated in the same period. The date above will
           change.
         </p>
 
