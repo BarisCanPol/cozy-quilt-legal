@@ -16,7 +16,7 @@
         <a href="terms.html">Terms</a>
       </nav>
       <p class="lang-switch"><a href="#tr">Türkçe</a> · <a href="#en">English</a></p>
-      <p class="meta">Effective / yürürlük: 8 December 2026 · package <code>com.cozyquilt.app</code></p>
+      <p class="meta">Effective / yürürlük: 11 December 2026 · package <code>com.cozyquilt.app</code></p>
     </header>
     <main>
       <section id="tr">
@@ -101,12 +101,10 @@
           duyuru da gösterebilir; bunlar da cihazınızda kurulur ve hatırlatmayı kapatınca durur.
         </p>
         <p>
-          Oyun içi özellikleri (ör. oyundaki bir seçim senaryosu) uzaktan açıp kapatmak için
-          <strong>Google Firebase Remote Config</strong> (Google LLC) kullanılır. Uygulama bu
-          anahtarları almak için Firebase’e uygulama kurulum kimliğiyle (Firebase installation ID)
-          bağlanır; kişisel veri (ad, e-posta, hesap, reklam kimliği) gönderilmez. Remote Config
-          yalnız Ayarlar → Gizlilik → “Kullanım verisi paylaş” açıkken çalışır; kapalıyken
-          uygulama ona bağlanmaz ve içindeki varsayılan anahtarları kullanır.
+          1.6.2’ye kadarki Android sürümleri, birkaç oyun özelliğinin ayarını (ör. bir seçim senaryosunun gösterilip
+          gösterilmeyeceği) almak için <strong>Google Firebase Remote Config</strong>’i (Google LLC) de kullanıyordu;
+          Firebase kurulum kimliğiyle ve yalnız “Kullanım verisi paylaş” açıkken. 1.6.3 ve sonrası (Android ve iOS) bunu
+          kullanmaz; daha eski bir iOS sürümü yayımlanmadı.
         </p>
         <p>
           Bu sürümde reklam veya ödeme üçüncü tarafı yoktur. Google Play ve Apple App Store uygulamanın
@@ -208,12 +206,10 @@
           what is new after an update); these are scheduled on your device too and stop when you turn the reminder off.
         </p>
         <p>
-          To switch in-game features on or off remotely (for example, a choice scenario in the
-          game), the app uses <strong>Google Firebase Remote Config</strong> (Google LLC). To fetch
-          these switches it contacts Firebase with the app-installation identifier (Firebase
-          installation ID); no personal data (name, email, account, advertising ID) is sent. Remote
-          Config only runs while Settings → Privacy → “Share usage data” is on; while off, the app
-          does not contact it and uses the switches built into the app.
+          Android versions up to 1.6.2 also used <strong>Google Firebase Remote Config</strong> (Google LLC) to receive
+          settings for a few game features (for example whether a choice scenario is shown), with the Firebase
+          installation ID and only while “Share usage data” was on. Version 1.6.3 and later (Android and iOS) do not use it;
+          no earlier iOS version was published.
         </p>
         <p>
           This version includes no advertising or payment third party. Google Play and the
